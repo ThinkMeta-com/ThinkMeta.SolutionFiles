@@ -30,6 +30,7 @@
         <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.CodeFix.Testing" Version="1.1.4" />
         <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.CodeRefactoring.Testing" Version="1.1.4" />
         <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="$(TM_MsCodeAnalysisVersion)" />
+        <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
         <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="$(TM_DotNetVersion)" />
         <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="$(TM_DotNetVersion)">
             <PrivateAssets>all</PrivateAssets>
@@ -41,6 +42,7 @@
         <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="$(TM_DotNetVersion)" />
         <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="$(TM_DotNetVersion)" />
         <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="$(TM_DotNetVersion)" />
+        <PackageVersion Include="Microsoft.Extensions.Http" Version="$(TM_DotNetVersion)" />
         <PackageVersion Include="Microsoft.Extensions.Identity.Core" Version="$(TM_DotNetVersion)" />
         <PackageVersion Include="Microsoft.Extensions.Identity.Stores" Version="$(TM_DotNetVersion)" />
         <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="$(TM_DotNetVersion)" />
@@ -56,7 +58,7 @@
         <PackageVersion Include="MSTest" Version="$(TM_MsTestVersion)" />
         <PackageVersion Include="MSTest.TestAdapter" Version="$(TM_MsTestVersion)" />
         <PackageVersion Include="MSTest.TestFramework" Version="$(TM_MsTestVersion)" />
-        <PackageVersion Include="Plotly.Blazor" Version="7.2.0" />
+        <PackageVersion Include="Plotly.Blazor" Version="8.0.1" />
         <PackageVersion Include="Plugin.BLE" Version="3.2.1" />
         <PackageVersion Include="QRCoder" Version="1.9.0" />
         <PackageVersion Include="System.Configuration.ConfigurationManager" Version="$(TM_DotNetVersion)" />
