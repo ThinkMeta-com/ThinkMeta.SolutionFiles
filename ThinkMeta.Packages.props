@@ -1,7 +1,7 @@
 <Project>
     <PropertyGroup>
         <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-        <TM_DotNetVersion Condition="'$(TM_DotNetVersion)' == ''">11.0.0</TM_DotNetVersion>
+        <TM_DotNetVersion Condition="'$(TM_DotNetVersion)' == ''">11.0.1</TM_DotNetVersion>
         <TM_MsTestVersion Condition="'$(TM_MsTestVersion)' == ''">4.5.3</TM_MsTestVersion>
         <TM_MsCodeAnalysisVersion Condition="'$(TM_MsCodeAnalysisVersion)' == ''">5.9.0</TM_MsCodeAnalysisVersion>
         <TM_MsMlVersion Condition="'$(TM_MsMlVersion)' == ''">5.0.1</TM_MsMlVersion>
@@ -50,7 +50,7 @@
         <PackageVersion Include="Microsoft.ML" Version="$(TM_MsMlVersion)" />
         <PackageVersion Include="Microsoft.ML.Vision" Version="$(TM_MsMlVersion)" />
         <PackageVersion Include="Microsoft.ML.ImageAnalytics" Version="$(TM_MsMlVersion)" />
-        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
         <PackageVersion Include="Microsoft.SqlServer.SqlManagementObjects" Version="181.46.0" />
         <PackageVersion Include="Microsoft.VisualStudio.SDK" Version="17.0.32112.339" />
         <PackageVersion Include="Microsoft.VSSDK.BuildTools" Version="17.14.2120" />
